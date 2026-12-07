@@ -83,7 +83,7 @@ replaceable package Medium=Modelica.Media.Air.MoistAir constrainedby
         origin={0,60})));
   Modelica.Blocks.Sources.Ramp ramp1(
     offset=1e5,
-    startTime=2,
+    startTime=3,
     height=1e5,
     duration=0) annotation (Placement(transformation(extent={{-40,70},{-20,90}})));
   Modelica.Thermal.HeatTransfer.Sources.FixedHeatFlow[

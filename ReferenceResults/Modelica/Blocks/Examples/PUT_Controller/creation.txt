@@ -1,0 +1,8 @@
+[ResultCreationLog]
+modelName = "Modelica.Blocks.Examples.PUT_Controller"
+
+// Experiment settings (standardized annotation)
+StartTime = 0.0    // arbitrary comment
+StopTime = 5.0     // arbitrary comment
+Interval = 0.00021    // arbitrary comment
+Tolerance = 1.23e-06     // arbitrary comment

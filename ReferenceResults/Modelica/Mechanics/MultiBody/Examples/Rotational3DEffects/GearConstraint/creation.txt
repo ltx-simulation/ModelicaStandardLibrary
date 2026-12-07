@@ -14,8 +14,8 @@ testDescription="Reg test MSL v4.0.0-rc.1"
 
 // Experiment settings (standardized annotation)
 StartTime=0
-StopTime=5 // from model
-Interval=0.001 // (stopTime-startTime)/5000
+StopTime=5.05 // from model
+Interval=0.00101 // (stopTime-startTime)/5000
 Tolerance=1e-06 // used default, because no tolerance annotation in model
 
 // Experiment settings (tool specific)
